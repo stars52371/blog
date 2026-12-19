@@ -10,7 +10,7 @@
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/EvanNotFound/vercel-hexo-template/tree/main&template=hexo)
 
-在线样例: https://hexo-template.ohevan.com_
+在线样例: https://hexo-template.ohevan.com
 
 ### 如何创建此示例
 
