@@ -16,31 +16,26 @@ leftbar:
   menu:
     - id: post
       title: 博客
-      icon: solar:documents-bold-duotone
+      icon: default:documents
       url: /
       accent: '#1BCDFC'
     - id: explore
       title: 探索
-      icon: solar:planet-bold-duotone
+      icon: example:planet
       url: /explore/
       accent: '#FA6400'
     - id: social
       title: 社交
-      icon: solar:chat-square-like-bold-duotone
+      icon: example:chat
       url: /friends/
       accent: '#F44336'
   widgets: []
   footer:
     actions:
       - type: link
-        icon: '<img src="https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/social/08a41b181ce68.svg"/>'
+        icon: default:github
         title: GitHub
         url: https://github.com/stars52371
-      - type: spacer
-      - type: link
-        icon: default:settings
-        title: 设置
-        url: /settings/
 
 rightbar:
   enabled: true
