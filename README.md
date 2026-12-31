@@ -1,21 +1,28 @@
-# CryStaR571（雨晨）的个人博客
+# CryStaR的ICU · 个人博客
 
-本博客使用 [Hexo](https://hexo.io/) 构建，通过 [Vercel](https://vercel.com/) 进行 Serverless 部署。
-主题为 [Stellar](https://github.com/xaoxuu/hexo-theme-stellar)
-文章更新频率低且完全随缘。
+线上地址：[blog.crystar.icu](https://blog.crystar.icu/)
 
-## 想用同样的方式搭建博客？
+使用 [Hexo 8](https://hexo.io/) + [Stellar](https://github.com/xaoxuu/hexo-theme-stellar) 主题构建，通过 Vercel 自动部署，评论基于 Twikoo。文章更新频率低且完全随缘。
 
-使用 Vercel 部署你自己的 Hexo 项目
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/EvanNotFound/vercel-hexo-template/tree/main&template=hexo)
-
-在线样例: https://hexo-template.ohevan.com
-
-### 如何创建此示例
-
-要开始使用 Hexo 并部署到 Vercel，你可以使用 [Hexo CLI](https://hexo.io/docs/index.html#Installation) 来初始化项目：
+## 本地常用命令
 
 ```shell
-$ hexo init project-name
+# 安装依赖（Node.js 26.x；Vercel 通过 package.json engines.node 指定）
+npm install
+
+# 本地预览
+npx hexo server
+
+# 新建文章
+npx hexo new "文章标题"
+
+# 静态构建
+npm run build
 ```
+
+## 目录说明
+
+- `source/_posts/`：文章 Markdown（短说带 `poster.topic`，常规文章无 `topic`）
+- `source/explore/`：探索页（嵌入 `panel.html`，已加入 `skip_render`）
+- `source/friends/`、`source/_data/links/`：友链页面与数据
+- `_config.yml` / `_config.stellar.yml`：Hexo 与 Stellar 主题配置

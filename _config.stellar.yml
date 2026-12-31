@@ -16,8 +16,9 @@ preconnect:
 # 一旦设置源站地址，非源站地址将不会被SEO收录，并且访问时弹出提示
 # 如果访问地址不在备用站主机列表，则警告信息为非法克隆
 canonical:
-  originalHost: # 主站点域名主机，例如 xaoxuu.com
+  originalHost: blog.crystar.icu # 主站点域名主机，例如 xaoxuu.com
   officialHosts: # 官方主机列表，每行一个，例如 xaoxuu.vercel.app
+    - blog-21yf.vercel.app
     - localhost
 
 open_graph:
@@ -329,12 +330,12 @@ comments:
 ######## Footer ########
 footer:
   social:
-      github:
-       icon: '<img src="https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/social/08a41b181ce68.svg"/>'
-       url: https://github.com/stars52371
-      theme:
-        icon: default:theme
-        onclick: 'switchTheme()'
+    github:
+      icon: '<img src="https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/social/08a41b181ce68.svg"/>'
+      url: https://github.com/stars52371
+    theme:
+      icon: default:theme
+      onclick: 'switchTheme()'
     # github:
     #   icon: '<img src="https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/social/08a41b181ce68.svg"/>'
     #   url: /
