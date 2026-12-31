@@ -258,4 +258,25 @@ inject:
       .article.banner .content[data-banner-tone="dark"] .banner-mask {
         opacity: 0;
       }
+      @media screen and (max-width: 667px) {
+        :root {
+          --fs-root: 15.5px;
+        }
+        .post-list .post-card.photo .cover-info {
+          padding: 0.75rem 0.9rem;
+        }
+        .post-list .post-card.photo .cover-info .topic {
+          font-size: 12px;
+          line-height: 1.3;
+          margin-bottom: 2px;
+        }
+        .post-list .post-card.photo .cover-info .headline {
+          font-size: 18px;
+          line-height: 1.25;
+        }
+        .post-list .post-card.photo .cover-info .caption {
+          font-size: 12px;
+          line-height: 1.38;
+        }
+      }
     </style>
