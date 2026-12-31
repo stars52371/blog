@@ -225,3 +225,24 @@ open_graph:
 
 structured_data:
   same_as: []
+
+inject:
+  head_end: |
+    <style>
+      .post-list .post-card.photo .cover-info .caption {
+        white-space: normal;
+        line-height: 1.45;
+      }
+      .post-list .post-card.photo .cover-info .headline {
+        line-height: 1.25;
+      }
+      .cover-info[data-banner-tone="dark"] .text,
+      .article.banner .content[data-banner-tone="dark"] .text,
+      .article.banner .content[data-banner-tone="dark"] .bread-nav,
+      .article.banner .content[data-banner-tone="dark"] .cap {
+        text-shadow: 0 1px 6px rgba(255, 255, 255, 0.55);
+      }
+      .article.banner .content[data-banner-tone="dark"] .banner-mask {
+        opacity: 0;
+      }
+    </style>
