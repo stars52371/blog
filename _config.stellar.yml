@@ -229,12 +229,25 @@ structured_data:
 inject:
   head_end: |
     <style>
-      .post-list .post-card.photo .cover-info .caption {
-        white-space: normal;
-        line-height: 1.45;
+      .post-list .post-card.photo .cover-info[position="top"] {
+        top: 0;
+        bottom: auto;
+      }
+      .post-list .post-card.photo .cover-info[position="bottom"] {
+        top: auto;
+        bottom: 0;
+      }
+      .post-list .post-card.photo .cover-info .topic {
+        font-size: calc(var(--fs-content-base) - 3px);
+        line-height: 1.35;
+        margin-bottom: 4px;
       }
       .post-list .post-card.photo .cover-info .headline {
         line-height: 1.25;
+      }
+      .post-list .post-card.photo .cover-info .caption {
+        white-space: normal;
+        line-height: 1.45;
       }
       .cover-info[data-banner-tone="dark"] .text,
       .article.banner .content[data-banner-tone="dark"] .text,
