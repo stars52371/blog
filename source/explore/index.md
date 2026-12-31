@@ -1,10 +1,12 @@
 ---
 title: 探索
-menu_id: explore
+active_menu: explore
 date: 2026-06-18 00:00:00
 updated: 2026-06-18 00:00:00
 rightbar:
-comments: false
+  widgets: []
+comments:
+  enabled: false
 ---
 
 <div class="explore-box">

@@ -1,5 +1,5 @@
 ---
-title: 用 AI 搓了一堆<br>没用的小玩意儿
+title: 用 AI 搓了一堆没用的小玩意儿
 excerpt: 也许都没啥大用，但看到想法成真的时候是真开心
 date: 2026-12-20 06:20:00
 updated: 2026-12-20 06:20:00
@@ -7,20 +7,14 @@ categories:
   - 闲谈
   - 短说
 published: true
-poster:
-  topic: 短说 <br> 2026-12-20
-  headline: 用 AI 搓了一堆<br>没用的小玩意儿
-  caption: 也许都没啥大用 <br> 但看到想法成真的时候是真开心
-  color: black
 tags:
   - 闲谈
   - 短说
   - AI
 cover: /images/ai-gadgets-banner.jpg
-banner: /images/ai-gadgets-banner.jpg
-comments:
-indexing:
-breadcrumb:
+banner:
+  headline: 用 AI 搓了一堆<br>没用的小玩意儿
+  tagline: 也许都没啥大用 <br> 但看到想法成真的时候是真开心
 ---
 
 最近重度用了很久 AI，回头一看，不知不觉已经整出来不少以前想都不敢想自己能做的东西。

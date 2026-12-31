@@ -1,5 +1,5 @@
 ---
-title: 尝试找回 <br> 用过PS的记忆
+title: 尝试找回用过PS的记忆
 excerpt: 混账，你学了甚麽
 date: 2025-01-24 17:17:44
 updated: 2025-01-24 17:17:44
@@ -7,20 +7,15 @@ categories:
   - 闲谈
   - 折腾
 published: true
-poster:
-  headline: 尝试找回<br>用过PS的记忆
-  caption: 2025.01.24 <br> 混账，你学了甚麽！？
-  color: 
 tags:
   - 闲谈
   - 折腾
   - PS
   - PhotoShop
 cover: https://pic1.imgdb.cn/item/67948540d0e0a243d4f7bfad.jpg
-banner: https://pic1.imgdb.cn/item/67948540d0e0a243d4f7bfad.jpg
-comments: 
-indexing: 
-breadcrumb:
+banner:
+  headline: 尝试找回<br>用过PS的记忆
+  tagline: 2025.01.24 <br> 混账，你学了甚麽！？
 ---
 >混账，你这在学校学了甚麽！？
 

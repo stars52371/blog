@@ -7,20 +7,14 @@ categories:
   - 闲谈
   - 短说
 published: true
-poster:
-  topic: 短说 <br> 2025-01-25
-  headline: 群聊提到的 <br> 编程游戏
-  caption: 有点既视感 <br> 好像曾经见到过这种游戏
-  color: 
 tags:
   - 闲谈
   - 短说
   - 编程
 cover: https://pic1.imgdb.cn/item/67947ed3d0e0a243d4f7bc9e.jpg
-banner: https://pic1.imgdb.cn/item/67947ed3d0e0a243d4f7bc9e.jpg
-comments:
-indexing:
-breadcrumb:
+banner:
+  headline: 群聊提到的<br>编程游戏
+  tagline: 有点既视感 <br> 好像曾经见到过这种游戏
 ---
 >打开群聊，望眼看见群聊记录
 

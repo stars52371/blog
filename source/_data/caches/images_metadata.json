@@ -1,0 +1,485 @@
+{
+  "version": 1,
+  "images": {
+    "https://blog.crystar.icu/images/ai-gadgets-banner.jpg": {
+      "updatedAt": "2026-12-31T06:11:25.434Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 2300,
+        "height": 1000
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          34.8521,
+          7.233,
+          76.3736,
+          1
+        ]
+      }
+    },
+    "https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/avatar/round/3442075.svg": {
+      "updatedAt": "2026-12-31T06:11:36.086Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 512,
+        "height": 512
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          213.0922,
+          39.5689,
+          45.6228,
+          0.7864
+        ]
+      }
+    },
+    "https://hazukii.top/usr/uploads/icon.jpg": {
+      "updatedAt": "2026-12-31T06:11:25.971Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 940,
+        "height": 939
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          263.2903,
+          20.1587,
+          74.1536,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6793891ed0e0a243d4f7a1a2.png": {
+      "updatedAt": "2026-12-31T06:11:35.128Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1920,
+        "height": 1080
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          168.0942,
+          3.1512,
+          32.6777,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6793892cd0e0a243d4f7a1a5.png": {
+      "updatedAt": "2026-12-31T06:11:32.593Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1280,
+        "height": 851
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          54.6735,
+          14.1362,
+          66.4746,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67938a4dd0e0a243d4f7a1ca.png": {
+      "updatedAt": "2026-12-31T06:11:28.670Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1920,
+        "height": 1040
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          206.4,
+          0.0048,
+          45.9057,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67938a7dd0e0a243d4f7a1d9.png": {
+      "updatedAt": "2026-12-31T06:11:29.154Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1310,
+        "height": 667
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          0,
+          0,
+          69.1388,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67938ac4d0e0a243d4f7a1e4.jpg": {
+      "updatedAt": "2026-12-31T06:11:33.000Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 680,
+        "height": 383
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          25.4291,
+          14.6636,
+          47.5487,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6794394fd0e0a243d4f7afad.png": {
+      "updatedAt": "2026-12-31T06:11:29.672Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1156,
+        "height": 426
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          217.2729,
+          9.0337,
+          24.7788,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/679439c1d0e0a243d4f7afaf.png": {
+      "updatedAt": "2026-12-31T06:11:30.177Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1121,
+        "height": 400
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          217.0759,
+          9.7621,
+          25.6285,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67943fd6d0e0a243d4f7b086.png": {
+      "updatedAt": "2026-12-31T06:11:30.687Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1128,
+        "height": 403
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          217.3847,
+          9.5643,
+          25.6472,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67944cccd0e0a243d4f7b2b5.png": {
+      "updatedAt": "2026-12-31T06:11:32.189Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1007,
+        "height": 426
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          211.4075,
+          9.7422,
+          24.8009,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67944d7dd0e0a243d4f7b2c5.png": {
+      "updatedAt": "2026-12-31T06:11:31.150Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1009,
+        "height": 337
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          212.4026,
+          10.7956,
+          26.6279,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67944f64d0e0a243d4f7b2f5.png": {
+      "updatedAt": "2026-12-31T06:11:31.597Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1264,
+        "height": 670
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          221.1207,
+          2.5335,
+          28.8808,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/679450b8d0e0a243d4f7b322.png": {
+      "updatedAt": "2026-12-31T06:11:32.099Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1919,
+        "height": 1036
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          212.23,
+          7.217,
+          25.5851,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67947ed3d0e0a243d4f7bc9e.jpg": {
+      "updatedAt": "2026-12-31T06:11:27.726Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1150,
+        "height": 500
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          235.3339,
+          11.133,
+          31.6836,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/67948540d0e0a243d4f7bfad.jpg": {
+      "updatedAt": "2026-12-31T06:11:30.436Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1150,
+        "height": 500
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          272.3083,
+          10.8792,
+          68.5105,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/679487ffd0e0a243d4f7c09f.png": {
+      "updatedAt": "2026-12-31T06:11:28.204Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 324,
+        "height": 533
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          234.4546,
+          9.9036,
+          18.1346,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6795f7c3d0e0a243d4f81153.jpg": {
+      "updatedAt": "2026-12-31T06:11:27.250Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1150,
+        "height": 500
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          197.4856,
+          7.4827,
+          38.4654,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6a191210c17c6e53b6581467.png": {
+      "updatedAt": "2026-12-31T06:11:25.423Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1917,
+        "height": 1161
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          290.7209,
+          3.1944,
+          36.8763,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6a191f03c17c6e53b6584024.jpg": {
+      "updatedAt": "2026-12-31T06:11:26.836Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 2300,
+        "height": 1000
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          5.5181,
+          16.0486,
+          81.044,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6a1e8f32b69adaba3f88425c.jpg": {
+      "updatedAt": "2026-12-31T06:11:26.325Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 2300,
+        "height": 1000
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          227.7264,
+          23.0524,
+          83.6369,
+          1
+        ]
+      }
+    },
+    "https://pic1.imgdb.cn/item/6a1e9a06b69adaba3f885e22.png": {
+      "updatedAt": "2026-12-31T06:11:40.975Z",
+      "error": "The operation was aborted due to timeout",
+      "retryAfter": 1798783900975
+    },
+    "https://pic1.imgdb.cn/item/6a3d9d1abb21102f81d762e4.jpg": {
+      "updatedAt": "2026-12-31T06:11:25.855Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 2300,
+        "height": 1000
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          28.7396,
+          17.2444,
+          35.4924,
+          1
+        ]
+      }
+    },
+    "https://s11.ax1x.com/2022/11/15/zEkeeO.md.jpg": {
+      "updatedAt": "2026-12-31T06:11:34.605Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 680,
+        "height": 383
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          25.4291,
+          14.6636,
+          47.5487,
+          1
+        ]
+      }
+    },
+    "https://s11.ax1x.com/2022/11/15/zEkXhd.png": {
+      "updatedAt": "2026-12-31T06:11:27.886Z",
+      "dimensions": {
+        "status": "ready",
+        "width": 1400,
+        "height": 600
+      },
+      "color": {
+        "status": "ready",
+        "algorithm": "hsla-mean-v1",
+        "size": 64,
+        "hsla": [
+          43.2674,
+          24.3558,
+          61.5011,
+          1
+        ]
+      }
+    }
+  }
+}
